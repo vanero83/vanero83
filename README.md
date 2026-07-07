@@ -12,4 +12,4 @@ Me interesan especialmente los proyectos donde la tecnología ayuda a explicar m
 
 ## Fun fact
 
-Tengo dos gatos (Hera y Merlín) oy fan de LEGO, los rompecabezas, la ciencia ficción y la fantasía. Así que, básicamente, me gustan los sistemas complejos y las piezas que encajan.
+Tengo dos gatos (Hera y Merlín), soy fan de LEGO, los rompecabezas, la ciencia ficción y la fantasía. Así que, básicamente, me gustan los sistemas complejos y las piezas que encajan.
