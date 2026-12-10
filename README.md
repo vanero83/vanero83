@@ -1,14 +1,19 @@
-# About me
+## About me
 
 Hola, soy Vanessa 👋
 
-Soy profesional de comunicación y adopción digital, con experiencia en formación, reporting, mejora de procesos y proyectos relacionados con Microsoft 365 y digital workplace.
+Trabajo donde se cruzan las personas, los procesos y los datos. Tengo experiencia en análisis de KPIs, reporting de rendimiento, formación, mejora de procesos y adopción digital en entornos de Microsoft 365, SharePoint y Digital Workplace.
 
-Actualmente estoy ampliando mi perfil con estudios en Data Analytics y un máster en Inteligencia Artificial. No vengo de un perfil técnico puro, pero precisamente por eso me interesa aprender a usar datos, automatización e IA de forma práctica: para conectar mejor la información con las personas, los procesos y la toma de decisiones.
+Mi forma de trabajar es analítica y estructurada: antes de decidir cómo abordar un problema, reúno información de distintas fuentes, defino qué sería un buen resultado y cuestiono las primeras conclusiones. Los datos me interesan porque explican qué está pasando y por qué, y lo que más me gusta es convertirlos en acciones claras que cualquiera pueda entender.
 
-En este GitHub voy documentando proyectos de aprendizaje relacionados con SQL, Python, Power BI y análisis de datos. Mi objetivo es construir una base práctica que complemente mi experiencia en comunicación, adopción y gestión del cambio.
+Ahora estoy reforzando esa parte con una especialización en Data Analytics (SQL, Python y Power BI) y un máster en IA e Innovación. Aquí tienes lo que he construido en ambos.
 
-Me interesan especialmente los proyectos donde la tecnología ayuda a explicar mejor, decidir mejor o trabajar mejor.
+## Proyectos destacados
+
+- **[Proyecto final · Madonna Song Explorer](https://github.com/vanero83/IT-Academy/tree/main/Proyecto_Final_Madonna)**: datos, metodología, dashboard en Power BI y explorador interactivo.
+- **[Especialización en Data Analytics · IT Academy](https://github.com/vanero83/IT-Academy)**: SQL, Python, consumo de APIs y Power BI.
+- **[Máster en IA e Innovación · Founderz](https://github.com/vanero83/Master-IA-Founderz)**: análisis de datos con IA, flujos de trabajo asistidos por IA e IA generativa.
+- **[Animal Detective](https://vanero83.github.io/Master-IA-Founderz/Proyecto%20extra%20-%20Animal%20Detective/animal_detective.html)**: juego educativo desarrollado con IA para mi sobrino.
 
 ## Fun fact
 
